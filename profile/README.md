@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cardinelabs/.github/main/assets/firma-arancio-su-scuro.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cardinelabs/.github/main/assets/firma-arancio-su-chiaro.png">
+  <img src="https://raw.githubusercontent.com/cardinelabs/.github/main/assets/firma-arancio-su-chiaro.png" alt="Cardine Labs" width="360">
+</picture>
+
 # Cardine Labs
 
 **Dependable building blocks for data, automation and AI agents.**
