@@ -4,34 +4,26 @@
   <img src="https://raw.githubusercontent.com/cardinelabs/.github/main/assets/firma-arancio-su-chiaro.png" alt="Cardine Labs" width="360">
 </picture>
 
-# Cardine Labs
+# Websites break between one visit and the next
 
-**Dependable building blocks for data, automation and AI agents.**
+A plugin changes a shop's URLs. Somebody adds a newsletter tool, and the SPF record goes over its limit of ten DNS lookups. Nobody tells the person who looks after the site.
 
-We build tools that sit at the joints between systems, where small failures become expensive ones. Every tool we ship follows the same rules:
+We make checks for people who look after many websites. [Results, prices and ready examples](https://cardinelabs.github.io/).
 
-- **Predictable cost** — the limit you set is the limit you pay for.
-- **Transparent runs** — every run reports what it did, what it skipped and why.
-- **Measured quality** — benchmarked on real sites before release, numbers in the README.
-- **Fast support** — issues answered within 48 hours.
+| Check | What you give | What you get |
+|---|---|---|
+| [Redirects after a move](https://apify.com/cardine-labs/url-status-redirect-checker) | Old and new addresses, or a Shopify CSV, a WordPress plugin export, a Netlify `_redirects` file, Apache `Redirect` lines | Every old address followed to the page where it ends, compared with the one you wanted |
+| [What is broken on a site](https://apify.com/cardine-labs/seo-site-auditor) | The home page | Broken links, missing titles, noindex and more. A to-do list with one line per cause, and new faults marked from the second run |
+| [Domains and email](https://apify.com/cardine-labs/domain-email-dns-audit) | A list of domains | SPF, DMARC, DKIM, expiry dates, certificates, and what changed since the last run |
 
-## Apify Actors
+A fault is marked as fixed only when the pages that had it were read again, or are gone.
 
-| Actor | What it does |
-|---|---|
-| [MD Crawler RAG](https://apify.com/cardine-labs/md-crawler-rag) | Website to clean Markdown and heading-aware chunks for RAG. Hard page cap, incremental re-crawls. |
-| [SEO Site Auditor](https://apify.com/cardine-labs/seo-site-auditor) | Technical SEO audit with priorities, 0-100 score and run-to-run diff. |
-| [Shop Price Monitor](https://apify.com/cardine-labs/shop-price-monitor) | Price and stock changes from Shopify and WooCommerce stores, with webhooks. |
-| [News Feed Monitor](https://apify.com/cardine-labs/news-feed-monitor) | Many RSS/Atom feeds, only new articles, duplicates across outlets merged. |
-| [Tech Stack Detector](https://apify.com/cardine-labs/tech-stack-detector) | What a website runs on (CMS, e-commerce, analytics, hosting), with evidence. |
+## Free
+- [Check 50 domains for broken SPF and DMARC records](https://cardinelabs.github.io/domain-check/), in the browser.
+- [We read the SPF records of 36,580 domains. 1,492 stop before the end.](https://cardinelabs.github.io/domain-check/broken-spf-records/)
+- [A small website that we broke on purpose](https://github.com/cardinelabs/faulty-site), to test crawlers and link checkers.
+- [fs-sandbox-mcp](https://github.com/cardinelabs/fs-sandbox-mcp), a filesystem server for MCP with a policy file, an audit log, dry runs and undo.
 
-## MCP servers
+Other tools, for prices, feeds, documents and more: [apify.com/cardine-labs](https://apify.com/cardine-labs).
 
-| Server | What it does |
-|---|---|
-| [fs-sandbox-mcp](https://github.com/cardinelabs/fs-sandbox-mcp) | Filesystem MCP server with declarative policy, tamper-evident audit log, dry-run writes and undo. Regression tests for known path-confinement bug classes. `npx -y @cardinelabs/fs-sandbox-mcp` |
-
-## Coming next
-More MCP servers for AI agents and small self-hostable serverless tools.
-
-Questions or ideas: open an issue on any Actor page.
+If a result looks wrong, or your file is not read, open an issue on the page of the tool, or write to daledomail@gmail.com.
