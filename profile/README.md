@@ -16,6 +16,8 @@ We make checks for people who look after many websites. [Results, prices and rea
 | [What is broken on a site](https://apify.com/cardine-labs/seo-site-auditor) | The home page | Broken links, missing titles, noindex and more. A to-do list with one line per cause, and new faults marked from the second run |
 | [Domains and email](https://apify.com/cardine-labs/domain-email-dns-audit) | A list of domains | SPF, DMARC, DKIM, expiry dates, certificates, and what changed since the last run |
 
+The same three checks work inside Claude, Cursor, VS Code and other assistants: [web-tools-mcp](https://github.com/cardinelabs/web-tools-mcp).
+
 A fault is marked as fixed only when the pages that had it were read again, or are gone.
 
 ## Free
